@@ -30,7 +30,7 @@ A roadside failure costs far more than the repair (towing, delays, customer pena
 
 ## Run it
 ```bash
-git clone https://github.com/<your-user>/truck-predictive-maintenance-rl.git
+git clone https://github.com/ValeriaHdzGcia/truck-predictive-maintenance-rl.git
 cd truck-predictive-maintenance-rl
 pip install -r requirements.txt
 jupyter notebook notebooks/predictive_maintenance_rl.ipynb
